@@ -57,6 +57,12 @@
   .nav-tags{font-size:12px;color:var(--text-2);display:none;}
   @media(min-width:640px){.nav-tags{display:block;}}
 
+  /* ===== 语言切换 ===== */
+  .langs{display:flex;flex-wrap:wrap;gap:8px;justify-content:flex-end;max-width:960px;margin:0 auto;padding:16px 20px 0;}
+  .lang-btn{font:inherit;font-size:13px;cursor:pointer;color:var(--text-2);background:var(--card);border:1px solid var(--line);border-radius:999px;padding:6px 14px;}
+  .lang-btn:hover{color:var(--text);border-color:var(--pink);}
+  .lang-btn.active{color:#fff;background:var(--pink);border-color:var(--pink);font-weight:600;}
+
   /* ===== Hero ===== */
   header.hero{padding:64px 0 40px;border-bottom:1px solid var(--line);}
   .kicker{display:inline-flex;align-items:center;gap:6px;font-size:13px;color:var(--yellow);border:1px solid rgba(255,204,77,.35);padding:4px 12px;border-radius:999px;margin-bottom:22px;}
@@ -109,6 +115,17 @@
   .vs-col.blue li::before{color:var(--blue);}
   .vs-col.gray li::before{color:var(--text-2);}
 
+  /* ===== 来源备注 ===== */
+  .source-box{background:var(--bg-soft);border:1px solid var(--line);border-radius:16px;padding:24px;}
+  .source-box h3{font-size:16px;margin-bottom:12px;}
+  .source-box .quote{font-size:14px;color:var(--text-2);margin:10px 0;}
+  .source-box .who{font-size:13.5px;color:var(--text-2);margin-top:12px;line-height:1.8;}
+  .source-box .who b{color:var(--blue);}
+  .source-box .caution{margin-top:10px;font-size:12.5px;color:var(--text-2);}
+  .src-link{color:var(--blue);word-break:break-all;}
+  .src-tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px;}
+  .src-tags span{border:1px solid var(--line);border-radius:999px;padding:3px 12px;font-size:12px;color:var(--text-2);}
+
   /* ===== 投票 ===== */
   .poll{background:var(--bg-soft);border:1px solid var(--line);border-radius:20px;padding:30px 24px;text-align:center;}
   .poll h3{font-size:19px;margin-bottom:6px;}
@@ -149,6 +166,7 @@
   .cmt{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:20px;}
   .cmt .who{font-size:13px;font-weight:600;color:var(--blue);margin-bottom:8px;}
   .cmt .say{font-size:14px;color:var(--text-2);}
+  .ai-note{margin-top:22px;font-size:12.5px;color:var(--text-2);}
 
   footer{padding:36px 0 48px;color:var(--text-2);font-size:13px;text-align:center;}
   .tags{margin-top:12px;display:flex;gap:10px;justify-content:center;flex-wrap:wrap;}
@@ -163,6 +181,15 @@
     <div class="nav-tags">#养女儿 #家庭教育 #勇敢自信</div>
   </div>
 </nav>
+
+<div class="langs" role="group" aria-label="Language">
+  <button class="lang-btn active" data-lang="zh">中文</button>
+  <button class="lang-btn" data-lang="en">English</button>
+  <button class="lang-btn" data-lang="ja">日本語</button>
+  <button class="lang-btn" data-lang="ko">한국어</button>
+</div>
+
+<div id="content">
 
 <header class="hero">
   <div class="wrap">
@@ -257,6 +284,21 @@
 
 <section>
   <div class="wrap">
+    <div class="source-box">
+      <h3>话题来源 · 原视频</h3>
+      <p class="quote">原视频文案：“女儿‘不乖’是好事儿，比起懂事，我更希望我的女儿勇敢自信！”</p>
+      <p>原视频链接：<a class="src-link" href="https://v.douyin.com/W5UOVLq71Ns/" target="_blank" rel="noopener">https://v.douyin.com/W5UOVLq71Ns/</a></p>
+      <div class="src-tags">
+        <span>#女儿</span><span>#亲子教育</span><span>#大有学问</span><span>#家庭教育</span><span>#红果果绿泡泡</span>
+      </div>
+      <p class="who"><b>“红果果绿泡泡”是谁：</b>指中央电视台少儿频道（CCTV-14）《智慧树》栏目主持人组合——红果果（本名陈苏）、绿泡泡（本名耿晨晨）。二人 2003 年起搭档主持《智慧树》《小小智慧树》，2010 年结婚，是央视少儿频道的荧屏夫妻档。</p>
+      <p class="caution">备注：本站未能核实这条视频是否由其本人账号发布；该标签作为话题名词备注，不代表账号归属认证。页面仅作观点整理，不搬运原视频内容。</p>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
     <div class="poll" id="poll">
       <h3>你更希望孩子长成哪一种？</h3>
       <p>选择先存在本机浏览器；也可一键带到 GitHub Issues 留言</p>
@@ -308,6 +350,500 @@
     </div>
   </div>
 </section>
+
+</div><!-- /#content -->
+
+<!-- ================= English ================= -->
+<script type="text/html" id="lang-en">
+<header class="hero">
+  <div class="wrap">
+    <span class="kicker">● Trending topic summary</span>
+    <h1>Rather than being “obedient,” I’d rather my daughter be <span class="hl">brave and confident</span>.</h1>
+    <p class="sub">A public video about raising daughters: what adults call “good behavior” is sometimes just a child learning to stay out of trouble. This page lays out the alternative — allow “no”, allow mistakes, and give the child her confidence back.</p>
+    <div class="stats">
+      <div class="stat"><div class="num pink">Dare to say no</div><div class="label">Speak her mind first</div></div>
+      <div class="stat"><div class="num blue">Dare to try</div><div class="label">Review mistakes together</div></div>
+      <div class="stat"><div class="num yellow">Dare to ask</div><div class="label">Speak up with boundaries</div></div>
+    </div>
+  </div>
+</header>
+
+<section>
+  <div class="wrap">
+    <h2>Background</h2>
+    <div class="timeline">
+      <div class="tl-item">
+        <div class="tl-time">Video view</div>
+        <div class="tl-text">A public post on raising daughters argues that a “not obedient” daughter isn’t necessarily a bad thing; rather than praise for being docile, parents may want her brave and confident.</div>
+      </div>
+      <div class="tl-item">
+        <div class="tl-time">Common expectation</div>
+        <div class="tl-text">In many families girls are expected to be quiet, agreeable and out of the way; “good” is almost the highest rating a child can get.</div>
+      </div>
+      <div class="tl-item red">
+        <div class="tl-time">Another voice</div>
+        <div class="tl-text">Pushing obedience too hard may teach a child to put her own needs last and read adults’ moods before speaking. This page breaks that line of thinking down.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2>Four points of contention</h2>
+    <div class="cards">
+      <div class="card">
+        <div class="icon">🎭</div>
+        <h3>“Good behavior” can be repressed compliance</h3>
+        <p>Afraid to speak up, afraid to refuse, checking adults’ faces before opening her mouth. A child long praised for “being agreeable” may put pleasing others first and lose touch with what she actually wants.</p>
+        <span class="tag">Compliance · Self-repression</span>
+      </div>
+      <div class="card">
+        <div class="icon">💪</div>
+        <h3>Bravery and confidence hold up better</h3>
+        <p>She dares to ask, refuse and try; in relationships and work later she’s less easily walked over. Confidence isn’t born — it’s built from having her wishes expressed and taken seriously, again and again.</p>
+        <span class="tag">Confidence · Resilience</span>
+      </div>
+      <div class="card">
+        <div class="icon">👀</div>
+        <h3>Being “sensible” can mean reading moods too early</h3>
+        <p>A child who reads adults too early, prioritizing their feelings, pays for it in exhaustion and grievance. People used to yielding often build their sense of boundaries only later, as adults.</p>
+        <span class="tag">Mood-reading · Boundaries</span>
+      </div>
+      <div class="card">
+        <div class="icon">🌱</div>
+        <h3>Confidence is practiced</h3>
+        <p>Allow “no”, leave small decisions to her, empathize first and review after a mistake instead of cracking down at once. Afford the attempt, not only the result or rank.</p>
+        <span class="tag">Choice · Review · Encouragement</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2>Two ways of raising: what differs</h2>
+    <div class="vs">
+      <div class="vs-col blue">
+        <h3>🌤 Brave &amp; confident expectation</h3>
+        <ul>
+          <li>Disagreement is allowed; she can say “I don’t want to”</li>
+          <li>Trying is encouraged; mistakes are reviewed together, no “naughty” label</li>
+          <li>Small matters are her own call; she practices living with her choices</li>
+          <li>When refused or questioned, she explains her reasons instead of backing down at once</li>
+        </ul>
+      </div>
+      <div class="vs-col gray">
+        <h3>🌫 Obedient &amp; quiet expectation</h3>
+        <ul>
+          <li>The standard is “stay out of trouble”; quiet compliance is praised most</li>
+          <li>Dissent is often cut off: “Children shouldn’t talk back”</li>
+          <li>Big and small matters are arranged by adults; she needn’t decide anything</li>
+          <li>Slights are swallowed first; afraid of conflict, afraid of upsetting others</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="source-box">
+      <h3>Topic source · Original video</h3>
+      <p class="quote">Original caption: “Isn’t being naughty a good thing for a daughter? More than being obedient, I’d rather my daughter be brave and confident!”</p>
+      <p>Video link: <a class="src-link" href="https://v.douyin.com/W5UOVLq71Ns/" target="_blank" rel="noopener">https://v.douyin.com/W5UOVLq71Ns/</a></p>
+      <div class="src-tags">
+        <span>#daughter</span><span>#parenting</span><span>#familyeducation</span><span>#HongguoguoLvpapa</span>
+      </div>
+      <p class="who"><b>Who are “Hong Guoguo / Lv Paopao”:</b> the host duo of the CCTV-14 children’s show <em>Zhihui Tree</em> (Smart Tree): Hong Guoguo (real name Chen Su) and Lv Paopao (real name Geng Chenchen). They have co-hosted since 2003 and married in 2010, the only on-screen couple among CCTV children’s hosts.</p>
+      <p class="caution">Note: this site could not verify whether the video was posted by their official account. The tag is recorded as a topic term only and does not confirm account ownership. The page summarizes viewpoints only and does not republish the original video.</p>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="poll" id="poll">
+      <h3>Which kind of child would you rather raise?</h3>
+      <p>Choice is saved in this browser only; you can also carry it to a GitHub Issue</p>
+      <div class="poll-btns">
+        <button class="poll-btn vote-a" data-vote="a">Brave &amp; confident: speak up and refuse when needed</button>
+        <button class="poll-btn vote-b" data-vote="b">Obedient &amp; quiet: stay out of trouble, easy to raise</button>
+      </div>
+      <div class="bars" id="bars">
+        <div class="bar-row">
+          <div class="bar-label"><span>Brave &amp; confident</span><span id="pctA">—</span></div>
+          <div class="bar-track"><div class="bar-fill fill-a" id="fillA"></div></div>
+        </div>
+        <div class="bar-row">
+          <div class="bar-label"><span>Obedient &amp; quiet</span><span id="pctB">—</span></div>
+          <div class="bar-track"><div class="bar-fill fill-b" id="fillB"></div></div>
+        </div>
+      </div>
+      <div class="issue-box" id="issueBox">
+        <label for="issueMsg">Additional note (optional, included in the Issue body)</label>
+        <textarea id="issueMsg" placeholder="Why do you side this way…"></textarea>
+        <button class="issue-btn" id="issueBtn">🐙 Submit this view on GitHub Issues</button>
+        <div class="issue-hint">Opens a new GitHub Issue page with title and body pre-filled; you must log in and submit yourself. The page holds no credentials.</div>
+      </div>
+      <div class="poll-note" id="note">Tap to vote · Sample baseline: Brave 71% / Obedient 29%</div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2>Voices in the comments</h2>
+    <div class="comments">
+      <div class="cmt">
+        <div class="who">@Onlooker</div>
+        <div class="say">“A child praised for being good often learns first how to please adults, not what she actually wants.”</div>
+      </div>
+      <div class="cmt">
+        <div class="who">@Reasonable parent</div>
+        <div class="say">“Bravery isn’t rulelessness. Boundaries and manners still get taught, but the right to voice wishes and refuse unfair demands belongs to the child.”</div>
+      </div>
+      <div class="cmt">
+        <div class="who">@Been there</div>
+        <div class="say">“I was expected to be sensible growing up; as an adult I was unused to refusing others, and built my boundaries bit by bit later.”</div>
+      </div>
+      <div class="cmt">
+        <div class="who">@Peer view</div>
+        <div class="say">“Girls raised to be docile get hurt more easily in relationships; confidence is saved up from daring to say no, little by little.”</div>
+      </div>
+    </div>
+    <p class="ai-note"><strong>AI translation:</strong> This English version was machine-translated from the Chinese original; if anything differs, the Chinese version prevails.</p>
+  </div>
+</section>
+</script>
+
+<!-- ================= 日本語 ================= -->
+<script type="text/html" id="lang-ja">
+<header class="hero">
+  <div class="wrap">
+    <span class="kicker">● 話題の整理</span>
+    <h1>「おとなしい」より、娘には<span class="hl">勇敢で自信を持つ子</span>に育ってほしい。</h1>
+    <p class="sub">娘の育て方をめぐる公開動画：大人の言う「いい子」は、単に面倒をかけないよう学んだだけかもしれない。このページでは別の考え方を整理——「ノー」を言っていい、失敗していい、自信と胆力を子どもに返そう。</p>
+    <div class="stats">
+      <div class="stat"><div class="num pink">ノーと言える</div><div class="label">まず自分の意思を伝える</div></div>
+      <div class="stat"><div class="num blue">挑戦できる</div><div class="label">失敗は一緒に振り返る</div></div>
+      <div class="stat"><div class="num yellow">求められる</div><div class="label">境界を持って口を開ける</div></div>
+    </div>
+  </div>
+</header>
+
+<section>
+  <div class="wrap">
+    <h2>話題の由来</h2>
+    <div class="timeline">
+      <div class="tl-item">
+        <div class="tl-time">動画の論点</div>
+        <div class="tl-text">娘の育て方についての公開コンテンツは、「聞き分けのない」娘が悪いとは限らない、お利口さんと褒められるより、勇敢で自信を持ってほしいと訴える。</div>
+      </div>
+      <div class="tl-item">
+        <div class="tl-time">よくある期待</div>
+        <div class="tl-text">多くの家庭で女の子は静かで従順、手をかけさせないことが求められ、「いい子」が最高の評価になりがち。</div>
+      </div>
+      <div class="tl-item red">
+        <div class="tl-time">もう一つの声</div>
+        <div class="tl-text">従順を強いると、子どもは自分の欲求を後回しにし、大人の顔色をうかがってから話すようになる。このページではその考えを分解して整理する。</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2>論点の四つの焦点</h2>
+    <div class="cards">
+      <div class="card">
+        <div class="icon">🎭</div>
+        <h3>「いい子」は抑圧された従順かもしれない</h3>
+        <p>表現も拒否も怖く、口を開ける前に大人の顔色をうかがう。長く「従順」と褒められた子は、他人を喜ばせることを優先し、自分が何を望むか分からなくなりがち。</p>
+        <span class="tag">従順 · 自己抑圧</span>
+      </div>
+      <div class="card">
+        <div class="icon">💪</div>
+        <h3>勇敢と自信は物事に耐える力になる</h3>
+        <p>求め、拒み、挑戦する勇気があれば、人間関係や職場でも扱われにくい。胆力は生まれつきではなく、意思を伝えて真摯に応えられる経験を積み重ねて貯まるもの。</p>
+        <span class="tag">胆力 · 回復力</span>
+      </div>
+      <div class="card">
+        <div class="icon">👀</div>
+        <h3>「しっかり者」は早くから顔色を読んでいるのかも</h3>
+        <p>大人の感情を優先して察しすぎる子どもは、消耗と不満を代償にする。譲り慣れた人は、境界感を大人になってから少しずつ補うことが多い。</p>
+        <span class="tag">顔色読み · 境界感</span>
+      </div>
+      <div class="card">
+        <div class="icon">🌱</div>
+        <h3>胆力は練習で育つ</h3>
+        <p>「ノー」を許し、小さな決定は本人に任せ、失敗してもまず共感して振り返る、頭ごなしに抑圧しない。結果や順位だけでなく、挑戦を認める。</p>
+        <span class="tag">選択 · 振り返り · 励まし</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2>二つの育て方、違いはどこに</h2>
+    <div class="vs">
+      <div class="vs-col blue">
+        <h3>🌤 勇敢自信型の期待</h3>
+        <ul>
+          <li>異なる意見を表現してよい、「嫌だ」と言える</li>
+          <li>挑戦を後押し、失敗は一緒に振り返り、「わがまま」レッテルを貼らない</li>
+          <li>小さなことは自分で決め、選択の結果を引き受ける練習をする</li>
+          <li>拒否されたり問われたりしても、即座に引き下がらず理由を説明する</li>
+        </ul>
+      </div>
+      <div class="vs-col gray">
+        <h3>🌫 従順おとなしい型の期待</h3>
+        <ul>
+          <li>基準は「面倒をかけない」、静かに従うのが一番褒められる</li>
+          <li>反論はよく遮られる：「子どもは黙っていて」</li>
+          <li>大小問わず大人が決め、本人が決断する必要はない</li>
+          <li>不快なことはまず耐え、衝突や他人の不機嫌を恐れる</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="source-box">
+      <h3>話題の出典 · 元動画</h3>
+      <p class="quote">元動画の文案：「娘の“聞き分けなさ”は悪いことじゃない。従順というより、娘には勇敢で自信を持ってほしい！」</p>
+      <p>動画リンク：<a class="src-link" href="https://v.douyin.com/W5UOVLq71Ns/" target="_blank" rel="noopener">https://v.douyin.com/W5UOVLq71Ns/</a></p>
+      <div class="src-tags">
+        <span>#娘</span><span>#子育て</span><span>#家庭教育</span><span>#红果果绿泡泡</span>
+      </div>
+      <p class="who"><b>「红果果绿泡泡」とは：</b>CCTV-14 子ども向け番組『智慧樹』の司会者コンビ。紅果果（本名：陳蘇）と緑泡泡（本名：耿晨晨）。2003 年から共演し、2010 年に結婚。CCTV 子ども向け番組唯一の屏幕上の夫婦コンビ。</p>
+      <p class="caution">注記：この動画が本人の公式アカウントから投稿されたものかは確認できていません。タグは話題名としての備考で、アカウント帰属を証明するものではありません。ページは見解の整理のみで、元動画の内容を複製していません。</p>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="poll" id="poll">
+      <h3>どんな子に育ってほしいですか？</h3>
+      <p>選択はこのブラウザに保存されます。GitHub Issues にも送信できます</p>
+      <div class="poll-btns">
+        <button class="poll-btn vote-a" data-vote="a">勇敢自信：意見を言い、拒否もできる</button>
+        <button class="poll-btn vote-b" data-vote="b">従順おとなしい：面倒をかけず、手がかからない</button>
+      </div>
+      <div class="bars" id="bars">
+        <div class="bar-row">
+          <div class="bar-label"><span>勇敢自信</span><span id="pctA">—</span></div>
+          <div class="bar-track"><div class="bar-fill fill-a" id="fillA"></div></div>
+        </div>
+        <div class="bar-row">
+          <div class="bar-label"><span>従順おとなしい</span><span id="pctB">—</span></div>
+          <div class="bar-track"><div class="bar-fill fill-b" id="fillB"></div></div>
+        </div>
+      </div>
+      <div class="issue-box" id="issueBox">
+        <label for="issueMsg">補足メモ（任意、Issue 本文に入ります）</label>
+        <textarea id="issueMsg" placeholder="なぜその立場か教えてください…"></textarea>
+        <button class="issue-btn" id="issueBtn">🐙 GitHub Issues に意見を送信</button>
+        <div class="issue-hint">GitHub の新規 Issue ページが開き、タイトルと本文は事前入力済みです。送信はご自身のログイン後に行ってください。認証情報は保持しません。</div>
+      </div>
+      <div class="poll-note" id="note">クリックで投票 · サンプル基準票：勇敢自信 71% / 従順 29%</div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2>コメントのいくつかの声</h2>
+    <div class="comments">
+      <div class="cmt">
+        <div class="who">@傍観者</div>
+        <div class="say">「いい子と褒められた子は、まず大人を喜ばせる方法を学び、自分が何を望むかは後回しにしがちです。」</div>
+      </div>
+      <div class="cmt">
+        <div class="who">@理性的な親</div>
+        <div class="say">「勇敢は無法ではない。境界と礼儀は教えるべきですが、意思を伝え不合理な要求を拒む権利は子どもに残すべきです。」</div>
+      </div>
+      <div class="cmt">
+        <div class="who">@経験者</div>
+        <div class="say">「子どもの頃からしっかり者を求められ、大人になって他人を断るのが苦手で、境界感は後から少しずつ補いました。」</div>
+      </div>
+      <div class="cmt">
+        <div class="who">@同世代</div>
+        <div class="say">「従順に育てられた女の子は人間関係で損をしやすい。胆力はノーと言えることから少しずつ貯まります。」</div>
+      </div>
+    </div>
+    <p class="ai-note"><strong>AI 翻訳：</strong>この日本語版は中国語原文から機械翻訳したものです。相違がある場合は中国語版を優先します。</p>
+  </div>
+</section>
+</script>
+
+<!-- ================= 한국어 ================= -->
+<script type="text/html" id="lang-ko">
+<header class="hero">
+  <div class="wrap">
+    <span class="kicker">● 화제 정리</span>
+    <h1>"얌전함"보다, 딸이 <span class="hl">용감하고 자신감 있게</span> 컸으면 좋겠어요.</h1>
+    <p class="sub">딸 키우기를 다룬 공개 영상: 어른이 말하는 "착함"은 때때로 아이가 귀찮게 하지 않는 법을 배운 것일 뿐입니다. 이 페이지는 다른 생각을 정리합니다 — "아니오"를 말해도 좋고, 실수해도 좋으며, 아이에게 자신감을 돌려주자는 것입니다.</p>
+    <div class="stats">
+      <div class="stat"><div class="num pink">거절할 줄 알아야</div><div class="label">먼저 자기 뜻을 말하기</div></div>
+      <div class="stat"><div class="num blue">시도할 줄 알아야</div><div class="label">틀리면 함께 돌아보기</div></div>
+      <div class="stat"><div class="num yellow">요청할 줄 알아야</div><div class="label">경계를 지키며 말하기</div></div>
+    </div>
+  </div>
+</header>
+
+<section>
+  <div class="wrap">
+    <h2>화제의 유래</h2>
+    <div class="timeline">
+      <div class="tl-item">
+        <div class="tl-time">영상 관점</div>
+        <div class="tl-text">딸 키우기를 다룬 공개 콘텐츠는 "말 안 듣는" 딸이 꼭 나쁜 것만은 아니며, 착하다는 칭찬보다 용감하고 자신감 있기를 바란다고 말합니다.</div>
+      </div>
+      <div class="tl-item">
+        <div class="tl-time">흔한 기대</div>
+        <div class="tl-text">많은 집에서 딸은 조용하고 순종적이며 눈에 띄지 않아야 한다고 여기고, "착함"이 거의 최고의 평가입니다.</div>
+      </div>
+      <div class="tl-item red">
+        <div class="tl-time">다른 목소리</div>
+        <div class="tl-text">순종을 강요하면 아이가 자기 필요를 뒤로 미루고 어른 눈치를 본 뒤에 말하는 습관이 들 수 있습니다. 이 페이지는 그 생각을 나눠 정리합니다.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2>네 가지 쟁점</h2>
+    <div class="cards">
+      <div class="card">
+        <div class="icon">🎭</div>
+        <h3>"착함"은 눌린 순종일 수 있다</h3>
+        <p>말도 거절도 두려워하고 말문을 열기 전에 어른 눈치를 봅니다. 오래 "순종적"이라 칭찬받은 아이는 남을 기쁘게 하는 걸 우선하고, 정작 자기가 뭘 원하는지 모를 수 있습니다.</p>
+        <span class="tag">순종 · 자기 억압</span>
+      </div>
+      <div class="card">
+        <div class="icon">💪</div>
+        <h3>용감하고 자신감 있는 쪽이 버티는 힘이 된다</h3>
+        <p>요청하고 거절하고 시도할 줄 알아야, 관계와 직장에서 쉽게 밀리지 않습니다. 자신감은 타고나는 게 아니라, 뜻을 말하고 진지하게 응답받은 경험이 쌓여 생깁니다.</p>
+        <span class="tag">자신감 · 회복력</span>
+      </div>
+      <div class="card">
+        <div class="icon">👀</div>
+        <h3>"얌전함"은 일찍 눈치를 배운 것일 수 있다</h3>
+        <p>어른 감정을 먼저 살피는 아이는 소진과 서러움을 대가로 치릅니다. 양보에 익숙한 사람은 경계 감각을 어른이 돼서야 조금씩 보충하는 경우가 많습니다.</p>
+        <span class="tag">눈치 보기 · 경계 감각</span>
+      </div>
+      <div class="card">
+        <div class="icon">🌱</div>
+        <h3>자신감은 연습으로 자란다</h3>
+        <p>"아니오"를 허용하고 작은 결정은 본인에게 맡기며, 실수해도 먼저 공감하고 돌아보고, 한 번에 몰아세우지 않습니다. 결과나 등수만이 아니라 시도를 인정합니다.</p>
+        <span class="tag">선택 · 돌아봄 · 격려</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2>두 가지 양육 기대, 차이는 어디에</h2>
+    <div class="vs">
+      <div class="vs-col blue">
+        <h3>🌤 용감 자신감형 기대</h3>
+        <ul>
+          <li>다른 의견을 표현해도 좋고, "싫어"라고 말할 수 있다</li>
+          <li>시도를 북돋우고, 틀리면 함께 돌아보며 "말썽꾸러기" 딱지를 붙이지 않는다</li>
+          <li>작은 일은 본인이 정하고, 선택의 결과를 감당하는 연습을 한다</li>
+          <li>거절당하거나 의문을 받아도 바로 물러서지 않고 이유를 설명한다</li>
+        </ul>
+      </div>
+      <div class="vs-col gray">
+        <h3>🌫 얌전 순종형 기대</h3>
+        <ul>
+          <li>기준은 "귀찮게 하지 않는 것", 조용히 순종할 때 가장 칭찬받는다</li>
+          <li>반대 의견은 자르기 쉽다: "얘는 말 참견 마"</li>
+          <li>크고 작은 일을 어른이 정하고, 본인이 결정할 필요가 없다</li>
+          <li>모욕을 먼저 참고, 갈등과 다른 사람의 불쾌함을 두려워한다</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="source-box">
+      <h3>화제 출처 · 원본 영상</h3>
+      <p class="quote">원본 문구: "딸한테 '말 안 듣는' 게 좋은 거 아닐까? 얌전함보다, 딸이 용감하고 자신감 있었으면 좋겠어!"</p>
+      <p>영상 링크: <a class="src-link" href="https://v.douyin.com/W5UOVLq71Ns/" target="_blank" rel="noopener">https://v.douyin.com/W5UOVLq71Ns/</a></p>
+      <div class="src-tags">
+        <span>#딸</span><span>#자녀 교육</span><span>#가정 교육</span><span>#红果果绿泡泡</span>
+      </div>
+      <p class="who"><b>"红果果绿泡泡"는 누구:</b> CCTV-14 어린이 채널 프로그램 《스마트 트리(智慧樹)》의 진행자 콤비로, 홍과과(본명 천쑤)와 뤄포포(본명 갱천천)입니다. 2003년부터 함께 진행했고 2010년 결혼했으며, CCTV 어린이 프로그램 유일한 스크린 부부 콤비입니다.</p>
+      <p class="caution">비고: 이 영상이 본인 계정에서 올린 것인지는 확인하지 못했습니다. 해당 태그는 화제 명칭에 대한 비고일 뿐 계정 귀속을 인증하지 않습니다. 페이지는 관점 정리만 하며 원본 영상을 복제하지 않습니다.</p>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="poll" id="poll">
+      <h3>어떤 아이로 자랐으면 좋겠나요?</h3>
+      <p>선택은 이 브라우저에만 저장됩니다. GitHub Issues로도 의견을 보낼 수 있습니다</p>
+      <div class="poll-btns">
+        <button class="poll-btn vote-a" data-vote="a">용감 자신감: 말도 하고 거절도 할 줄 안다</button>
+        <button class="poll-btn vote-b" data-vote="b">얌전 착함: 귀찮게 하지 않고 말 잘 듣는다</button>
+      </div>
+      <div class="bars" id="bars">
+        <div class="bar-row">
+          <div class="bar-label"><span>용감 자신감</span><span id="pctA">—</span></div>
+          <div class="bar-track"><div class="bar-fill fill-a" id="fillA"></div></div>
+        </div>
+        <div class="bar-row">
+          <div class="bar-label"><span>얌전 착함</span><span id="pctB">—</span></div>
+          <div class="bar-track"><div class="bar-fill fill-b" id="fillB"></div></div>
+        </div>
+      </div>
+      <div class="issue-box" id="issueBox">
+        <label for="issueMsg">추가 메모(선택 사항, Issue 본문에 들어갑니다)</label>
+        <textarea id="issueMsg" placeholder="왜 그쪽에 섰는지 적어 주세요…"></textarea>
+        <button class="issue-btn" id="issueBtn">🐙 GitHub Issues에 의견 제출</button>
+        <div class="issue-hint">GitHub 새 Issue 페이지가 열리며 제목과 본문이 미리 채워져 있습니다. 직접 로그인 후 제출해야 합니다. 페이지는 인증 정보를 보관하지 않습니다.</div>
+      </div>
+      <div class="poll-note" id="note">클릭해 투표 · 샘플 기준표: 용감 자신감 71% / 얌전 29%</div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2>댓글 속 여러 목소리</h2>
+    <div class="comments">
+      <div class="cmt">
+        <div class="who">@방관자</div>
+        <div class="say">"착하다 칭찬받던 아이는 어른을 기쁘게 하는 법부터 배우고, 정작 자기가 뭘 원하는지는 뒤로 미루기 쉬워요."</div>
+      </div>
+      <div class="cmt">
+        <div class="who">@합리적 부모</div>
+        <div class="say">"용감한 게 무규칙은 아니에요. 선과 예의는 가르쳐야 하지만, 뜻을 말하고 부당한 요구를 거절할 권리는 아이에게 남겨 둬야 해요."</div>
+      </div>
+      <div class="cmt">
+        <div class="who">@경험자</div>
+        <div class="say">"어릴 때부터 얌전하길 요구받아서, 어른 돼서도 남을 거절하는 게 익숙지 않았고 경계 감각은 나중에 조금씩 보충했어요."</div>
+      </div>
+      <div class="cmt">
+        <div class="who">@또래 시선</div>
+        <div class="say">"순하게 키운 딸은 관계에서 더 쉽게 손해 봐요. 자신감은 아니오를 말할 줄 알면서 조금씩 쌓이는 거예요."</div>
+      </div>
+    </div>
+    <p class="ai-note"><strong>AI 번역:</strong> 이 한국어 버전은 중국어 원문을 기계 번역한 것입니다. 내용이 다르면 중국어 버전을 우선합니다.</p>
+  </div>
+</section>
+</script>
 
 <!-- FLN-CARDS:START -->
 <style id="friend-links-cards">
@@ -387,76 +923,138 @@
 </footer>
 
 <script>
-  // ===== 本地投票 =====
-  const BASE_A = 71, BASE_B = 29; // 示例基准比例
-  const KEY = 'daughter_brave_vote';
-  // GitHub Issues 目标仓库
-  const GH_OWNER = 'dujeongil-galaxy';
-  const GH_REPO = 'daughter-brave-over-docile';
-  const SIDE_TEXT = { a: '站勇敢自信', b: '站懂事乖巧' };
-  const buttons = document.querySelectorAll('.poll-btn');
-  const bars = document.getElementById('bars');
-  const note = document.getElementById('note');
-  const issueBox = document.getElementById('issueBox');
-  const issueBtn = document.getElementById('issueBtn');
-  const issueMsg = document.getElementById('issueMsg');
-  let currentVote = null;
+(function(){
+  var content = document.getElementById('content');
+  var zhHTML = content.innerHTML;
+  var store = 'dbdd.lang';
+  var btns = Array.prototype.slice.call(document.querySelectorAll('.lang-btn'));
+  var currentLang = 'zh';
 
-  function render(vote){
-    currentVote = vote;
-    let a = BASE_A, b = BASE_B;
-    if(vote === 'a'){ a += 1; }
-    if(vote === 'b'){ b += 1; }
-    const total = a + b;
-    const pa = Math.round(a/total*100);
-    const pb = 100 - pa;
-    bars.style.display = 'block';
-    document.getElementById('fillA').style.width = pa + '%';
-    document.getElementById('fillB').style.width = pb + '%';
-    document.getElementById('pctA').textContent = pa + '%';
-    document.getElementById('pctB').textContent = pb + '%';
-    buttons.forEach(btn=>btn.classList.toggle('active', btn.dataset.vote === vote));
-    if(vote){
-      note.textContent = '已记录你的选择 · 数据仅保存在本机浏览器';
-      issueBox.classList.add('show');
+  var BASE_A = 71, BASE_B = 29;
+  var KEY = 'daughter_brave_vote';
+  var GH_OWNER = 'dujeongil-galaxy';
+  var GH_REPO = 'daughter-brave-over-docile';
+  var I18N = {
+    zh: {
+      side:{a:'站勇敢自信',b:'站懂事乖巧'},
+      saved:'已记录你的选择 · 数据仅保存在本机浏览器',
+      askVote:'请先选择立场',
+      issueTitle:'[话题反馈] 比起懂事更希望女儿勇敢自信 · ',
+      issueSource:'- 来源话题：女儿“不乖”是好事，比起懂事更希望她勇敢自信',
+      issueEmpty:'（未填写补充留言）',
+      issueMemo:'留言',
+      issueFooter:'*本 Issue 由本地话题页预填生成，提交人以本人 GitHub 账号为准。*'
+    },
+    en: {
+      side:{a:'Brave & confident',b:'Obedient & quiet'},
+      saved:'Your choice is saved · stored only in this browser',
+      askVote:'Please choose a stance first',
+      issueTitle:'[Topic feedback] Rather than being obedient, I want my daughter brave and confident · ',
+      issueSource:'- Topic: a “not obedient” daughter can be a good thing; brave and confident over being docile',
+      issueEmpty:'(No additional note)',
+      issueMemo:'Note',
+      issueFooter:'*This Issue was pre-filled from the local topic page; the submitter is identified by their own GitHub account.*'
+    },
+    ja: {
+      side:{a:'勇敢自信派',b:'従順おとなしい派'},
+      saved:'選択を記録しました · データはこのブラウザのみに保存',
+      askVote:'まず立場を選んでください',
+      issueTitle:'[話題フィードバック] おとなしさより娘に勇敢自信を · ',
+      issueSource:'- 話題：娘の“聞き分けなさ”は悪いことではない、従順より勇敢自信を望む',
+      issueEmpty:'（補足メモなし）',
+      issueMemo:'メモ',
+      issueFooter:'*この Issue はローカルの話題ページから事前入力されました。送信者は本人の GitHub アカウントによります。*'
+    },
+    ko: {
+      side:{a:'용감 자신감 쪽',b:'얌전 착함 쪽'},
+      saved:'선택을 기록했습니다 · 데이터는 이 브라우저에만 저장됩니다',
+      askVote:'먼저 입장을 선택해 주세요',
+      issueTitle:'[화제 피드백] 얌전함보다 딸이 용감하고 자신감 있기를 · ',
+      issueSource:'- 화제: 딸이 “말 안 듣는” 것이 나쁘지 않다, 착함보다 용감 자신감을 바람',
+      issueEmpty:'(추가 메모 없음)',
+      issueMemo:'메모',
+      issueFooter:'*이 Issue는 로컬 화제 페이지에서 미리 채워졌습니다. 제출자는 본인 GitHub 계정 기준입니다.*'
     }
-  }
-  buttons.forEach(btn=>{
-    btn.addEventListener('click', ()=>{
-      const v = btn.dataset.vote;
-      localStorage.setItem(KEY, v);
-      render(v);
+  };
+
+  function initPoll(){
+    var t = I18N[currentLang];
+    var buttons = document.querySelectorAll('.poll-btn');
+    var bars = document.getElementById('bars');
+    var note = document.getElementById('note');
+    var issueBox = document.getElementById('issueBox');
+    var issueBtn = document.getElementById('issueBtn');
+    var issueMsg = document.getElementById('issueMsg');
+    var currentVote = null;
+
+    function render(vote){
+      currentVote = vote;
+      var a = BASE_A, b = BASE_B;
+      if(vote === 'a'){ a += 1; }
+      if(vote === 'b'){ b += 1; }
+      var total = a + b;
+      var pa = Math.round(a/total*100);
+      var pb = 100 - pa;
+      bars.style.display = 'block';
+      document.getElementById('fillA').style.width = pa + '%';
+      document.getElementById('fillB').style.width = pb + '%';
+      document.getElementById('pctA').textContent = pa + '%';
+      document.getElementById('pctB').textContent = pb + '%';
+      buttons.forEach(function(btn){ btn.classList.toggle('active', btn.dataset.vote === vote); });
+      if(vote){
+        note.textContent = t.saved;
+        issueBox.classList.add('show');
+      }
+    }
+    buttons.forEach(function(btn){
+      btn.addEventListener('click', function(){
+        var v = btn.dataset.vote;
+        try{ localStorage.setItem(KEY, v); }catch(e){}
+        render(v);
+      });
     });
-  });
-
-  // ===== 跳转 GitHub Issues（预填标题正文，不在前端持有凭证） =====
-  issueBtn.addEventListener('click', ()=>{
-    if(!GH_REPO){
-      alert('还没配置目标仓库：请在 index.html 顶部脚本里填上 GH_REPO。');
-      return;
+    if(issueBtn){
+      issueBtn.addEventListener('click', function(){
+        if(!currentVote){ alert(t.askVote); return; }
+        var side = t.side[currentVote];
+        var msg = issueMsg.value.trim();
+        var now = new Date().toLocaleString();
+        var title = t.issueTitle + side;
+        var body = [
+          '## ' + side,
+          t.issueSource,
+          '- ' + now,
+          '',
+          '## ' + t.issueMemo,
+          msg || t.issueEmpty,
+          '',
+          '---',
+          t.issueFooter
+        ].join('\n');
+        var url = 'https://github.com/' + GH_OWNER + '/' + GH_REPO + '/issues/new?title=' + encodeURIComponent(title) + '&body=' + encodeURIComponent(body);
+        window.open(url, '_blank');
+      });
     }
-    if(!currentVote){ alert('请先选择立场'); return; }
-    const side = SIDE_TEXT[currentVote];
-    const msg = issueMsg.value.trim();
-    const now = new Date().toLocaleString('zh-CN');
-    const title = `[话题反馈] 比起懂事更希望女儿勇敢自信 · ${side}`;
-    const body = [
-      `## 立场：${side}`,
-      `- 来源话题：女儿“不乖”是好事，比起懂事更希望她勇敢自信`,
-      `- 提交时间：${now}`,
-      '',
-      '## 留言',
-      msg || '（未填写补充留言）',
-      '',
-      '---',
-      '*本 Issue 由本地话题页预填生成，提交人以本人 GitHub 账号为准。*'
-    ].join('\n');
-    const url = `https://github.com/${GH_OWNER}/${GH_REPO}/issues/new?title=${encodeURIComponent(title)}&body=${encodeURIComponent(body)}`;
-    window.open(url, '_blank');
-  });
+    var saved = null;
+    try{ saved = localStorage.getItem(KEY); }catch(e){}
+    if(saved){ render(saved); }
+  }
 
-  const saved = localStorage.getItem(KEY);
-  if(saved){ render(saved); }
+  function apply(lang){
+    currentLang = lang;
+    var src = lang === 'zh' ? zhHTML : (document.getElementById('lang-' + lang) || {}).innerHTML || '';
+    if(!src) return;
+    content.innerHTML = src;
+    document.documentElement.lang = ({zh:'zh-CN',en:'en',ja:'ja',ko:'ko'})[lang] || 'zh-CN';
+    btns.forEach(function(b){ b.classList.toggle('active', b.getAttribute('data-lang') === lang); });
+    try{ localStorage.setItem(store, lang); }catch(e){}
+    initPoll();
+  }
+  btns.forEach(function(b){ b.addEventListener('click', function(){ apply(b.getAttribute('data-lang')); }); });
+  var saved;
+  try{ saved = localStorage.getItem(store); }catch(e){}
+  if(saved && saved !== 'zh'){ apply(saved); } else { initPoll(); }
+})();
 </script>
 
 <script type="application/ld+json">
