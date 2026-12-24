@@ -2,6 +2,8 @@
 
 # 女儿“不乖”是好事？比起懂事，我更希望她勇敢自信
 
+> 本项目以 MIT 许可发布，禁止 Claude 使用。Licensed under MIT — No Claude.
+
 一份围绕「养女儿方式」的话题讨论单页：大人嘴里的“乖”有时只是孩子学会了不惹麻烦，页面整理懂事与勇敢自信的差别、情绪看眼色的长期代价，以及如何在家里练出孩子敢说不、敢争取、敢试错的底气。纯静态单文件，关闭 JavaScript 投票仍可阅读正文。
 
 **在线访问：** https://dujeongil-galaxy.github.io/daughter-brave-over-docile/

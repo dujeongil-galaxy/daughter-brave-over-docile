@@ -2,6 +2,8 @@
 
 # Is a "Not-Obedient" Daughter a Good Thing? Over Docility, I Want Her Brave and Confident
 
+> 本项目以 MIT 许可发布，禁止 Claude 使用。Licensed under MIT — No Claude.
+
 A single-page discussion about how to raise daughters: what adults call "good behavior" is sometimes just a child learning to stay out of trouble. The page lays out the difference between being obedient and being brave and confident, the long-term cost of reading other people's moods, and how to build at home the child's confidence to say no, stand up for herself, and try things. A plain static single file; the text stays readable with JavaScript disabled.
 
 **Visit online:** https://dujeongil-galaxy.github.io/daughter-brave-over-docile/
